@@ -52,16 +52,8 @@ export default function Hero() {
             <StoreButtons apk />
           </div>
           <div className="col-lg-5">
-            <div className="ph" aria-hidden="true">
-              <div className="phone"><div className="scr">
-                <Image className="ic" src="/logo-square.png" alt="" width={76} height={76} />
-                <div className="in">Incoming call · TelloNumora</div>
-                <div className="n">+62 812-3456-7890</div>
-                <div className="vb">🛡️ Verified Caller</div>
-                <div className="tg"><span>Bank Mandiri CS</span><span>Business</span><span>Safe</span></div>
-                <div className="sc">Trust score 96/100 · 1,284 community votes</div>
-                <div className="acts"><i className="dec">✕</i><i className="acc">✆</i></div>
-              </div></div>
+            <div className="ph">
+              <div className="phone"><div className="scr"><Image className="shot" src="/app-screen.jpg" alt="TelloNumora app home screen" width={640} height={1266} priority /></div></div>
             </div>
           </div>
         </div>

@@ -88,3 +88,9 @@ footer{background:var(--pine);color:#b7e4cc;padding:56px 0 28px}
 h1,h2,h3,p{margin:0}
 .stat b{display:block;font:800 1.9rem 'Bricolage Grotesque';color:var(--forest)}.stat span{font-size:.92rem;color:var(--mut)}
 .tn-btn{border:0;color:#fff}.tn-btn:hover{color:#fff}
+
+.phone{height:auto;width:276px}
+.scr{padding:0;background:#E3F3DC;overflow:hidden;display:block}
+.scr:before{display:none}
+.scr .shot{display:block;width:100%;height:auto}
+@media(max-width:560px){.phone{width:250px}}
