@@ -62,10 +62,17 @@ export default function Home() {
     <main>
       <nav className="navbar navbar-expand-lg nav-shell sticky-top">
         <div className="container">
-          <a className="navbar-brand brand" href="#home" aria-label="TelloNumora home">
-            <span className="brand-mark"><i className="bi bi-telephone-fill" /></span>
-            Tello<span>Numora</span>
-          </a>
+            <a
+                className="navbar-brand brand"
+                href="#home"
+                aria-label="TelloNumora home"
+            >
+                <img
+                    src="/long.png"
+                    alt="TelloNumora Logo"
+                    className="tellonumora-logo"
+                />
+            </a>
           <button
             className="navbar-toggler border-0 shadow-none"
             type="button"
@@ -251,7 +258,13 @@ export default function Home() {
       <footer className="footer">
         <div className="container">
           <div className="footer-main">
-            <a className="navbar-brand brand" href="#home"><span className="brand-mark"><i className="bi bi-telephone-fill" /></span>Tello<span>Numora</span></a>
+              <a className="navbar-brand brand" href="#home">
+                  <img
+                      src="/long.png"
+                      alt="TelloNumora Logo"
+                      className="tellonumora-logo"
+                  />
+              </a>
             <p>Know who's calling. Make every connection count.</p>
             <a href="mailto:hello@tellonumora.example" className="footer-email">Contact us <i className="bi bi-arrow-up-right" /></a>
           </div>
